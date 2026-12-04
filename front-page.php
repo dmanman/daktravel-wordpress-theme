@@ -16,8 +16,8 @@ get_header();
         <div class="container hero-grid">
             <div class="hero-copy">
                 <div class="eyebrow">Johannesburg Travel Specialists</div>
-                <h1>Complex travel, handled properly.</h1>
-                <p class="hero-lead">D.A.K Travel manages international flights, groups, delegations, organisational travel and complicated journeys from South Africa. You receive experienced advice, clear options and a real person who remains accountable when plans change.</p>
+                <h1>South Africa–Israel travel, handled properly.</h1>
+                <p class="hero-lead">Since 2006, D.A.K Travel has arranged flights between South Africa and Israel, groups and delegations, business travel and complicated international journeys. You get experienced advice, clear options and a real person who stays accountable when plans change.</p>
                 <div class="hero-actions">
                     <a class="btn btn--primary" href="<?php echo esc_url( home_url( '/contact/#enquiry' ) ); ?>">Request a Travel Quote</a>
                     <a class="btn btn--whatsapp" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. I would like assistance with a new travel enquiry.' ) ); ?>" target="_blank" rel="noopener">WhatsApp a Travel Specialist</a>
@@ -49,7 +49,7 @@ get_header();
                     </div>
                     <figcaption class="hero-photo-meta" aria-hidden="true">
                         <span>The world, within reach.</span>
-                        <span>Flights · Groups · Business · Complex journeys</span>
+                        <span>South Africa–Israel · Groups · Business · Complex journeys</span>
                     </figcaption>
                 </figure>
             </div>
@@ -63,7 +63,10 @@ get_header();
                 <span class="google-review-source">Google Reviews</span>
             </div>
             <p class="google-review-quote"><strong>“Incredible service”</strong> <span>— Joni Kowensky</span></p>
-            <a class="google-review-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=D.A.K%20Travel%2C%2017%20Northfield%20Avenue%2C%20Glenhazel%2C%20Johannesburg">View on Google →</a>
+            <div class="google-review-actions">
+                <a class="google-review-link" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_google_reviews_url() ); ?>">Read our Google reviews →</a>
+                <a class="google-review-link google-review-link--secondary" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_google_review_url() ); ?>">Travelled with us? Leave a review</a>
+            </div>
         </div>
     </section>
 

@@ -6,7 +6,8 @@
             <p><a target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. I would like assistance with a travel enquiry.' ) ); ?>">WhatsApp Us</a><br>
             <a href="<?php echo esc_url( home_url( '/contact/#enquiry' ) ); ?>">Email / Send an enquiry</a><br>
             <span>Telephone: +27 11 440 5980</span><br>
-            <span>17 Northfield Avenue, Glenhazel, Johannesburg</span></p>
+            <span>17 Northfield Avenue, Glenhazel, Johannesburg</span><br>
+            <a target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_google_review_url() ); ?>">Travelled with us? Review us on Google</a></p>
         </div>
         <div>
             <h3 style="color:#fff;">Services</h3>

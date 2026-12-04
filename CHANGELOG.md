@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.3
+
+- Homepage headline leads with the South Africa–Israel specialism: "South Africa–Israel travel, handled properly."; the lead opens with "Since 2006". Headline sizes tuned so the buttons stay on the first screen.
+- Google review bar: "Read our Google reviews" now opens the D.A.K Business Profile (it was a Maps search), plus a "Leave a review" button.
+- Short links: `/review/` opens Google's write-a-review form, `/reviews/` the Business Profile (`inc/reviews.php`).
+- Footer: "Review us on Google" link.
+
 ## 0.4.2
 
 Search fixes from the December 2026 site audit (`inc/audit-fixes.php`):

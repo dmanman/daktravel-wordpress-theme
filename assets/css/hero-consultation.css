@@ -18,6 +18,8 @@
 .hero--consultation .hero-copy h1 {
   max-width: 720px;
   margin-bottom: 28px;
+  /* Sized for "South Africa–Israel travel, handled properly." in three lines. */
+  font-size: clamp(3.4rem, 5.6vw, 6rem);
 }
 
 .hero--consultation .hero-lead {
@@ -259,6 +261,40 @@
   box-shadow: 0 6px 16px rgba(26,115,232,.16);
 }
 
+.google-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.google-review-link.google-review-link--secondary {
+  border-color: rgba(23,105,210,.45);
+  background: #fff;
+  color: #1769d2;
+  box-shadow: none;
+}
+
+.google-review-link.google-review-link--secondary:hover {
+  border-color: #1558b0;
+  background: #f1f6fe;
+  color: #1558b0;
+}
+
+/* Two buttons need their own row below desktop width. */
+@media (max-width: 1100px) {
+  .google-review-bar .google-review-inner {
+    grid-template-columns: auto minmax(0,1fr);
+    row-gap: 12px;
+  }
+
+  .google-review-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}
+
 .google-review-link:hover {
   border-color: #1558b0;
   background: #1765cc;
@@ -335,7 +371,8 @@
   }
 
   .hero--consultation .hero-copy h1 {
-    font-size: clamp(2.75rem,14vw,4.2rem);
+    /* 12vw keeps "South Africa–Israel travel, handled properly." to three lines on phones. */
+    font-size: clamp(2.5rem,12vw,4.2rem);
   }
 
   .hero--consultation .hero-lead {
