@@ -71,9 +71,28 @@
                 <?php endwhile; ?>
             </div>
         <?php else : ?>
-            <div class="editorial-panel">
-                <h3>Travel updates are being prepared.</h3>
-                <p>For the latest information on your route, send D.A.K your travel dates and itinerary.</p>
+            <?php
+            // Until dated articles are published, list the current official-requirement guides.
+            $dak_guides = array(
+                'south-africa-traveller-declaration' => 'SARS now requires an online Traveller Declaration from everyone entering or leaving South Africa from 1 July 2026. Who it applies to, when to submit and the official links.',
+                'israel-eta-il-entry-requirements'   => 'Visa-exempt travellers to Israel need an approved ETA-IL before departure. Who needs one, the exemptions and the official application site.',
+            );
+            ?>
+            <div class="service-grid travel-update-grid">
+                <?php foreach ( $dak_guides as $dak_guide_slug => $dak_guide_summary ) : ?>
+                    <?php
+                    $dak_guide = get_page_by_path( $dak_guide_slug, OBJECT, 'page' );
+                    if ( ! ( $dak_guide instanceof WP_Post ) ) {
+                        continue;
+                    }
+                    ?>
+                    <article class="service-card travel-update-card">
+                        <div class="service-no"><?php echo esc_html( 'Updated ' . get_the_modified_date( 'j F Y', $dak_guide ) ); ?></div>
+                        <h3><a href="<?php echo esc_url( get_permalink( $dak_guide ) ); ?>"><?php echo esc_html( get_the_title( $dak_guide ) ); ?></a></h3>
+                        <p><?php echo esc_html( $dak_guide_summary ); ?></p>
+                        <a class="text-link" href="<?php echo esc_url( get_permalink( $dak_guide ) ); ?>">Read the guidance</a>
+                    </article>
+                <?php endforeach; ?>
             </div>
         <?php endif; ?>
         <?php wp_reset_postdata(); ?>

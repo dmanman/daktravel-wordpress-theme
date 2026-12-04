@@ -52,6 +52,7 @@ function daktravel_process_enquiry_submission() {
         'Group or delegation',
         'Business travel',
         'Complex personal travel',
+        'Mauritius or Zanzibar holiday',
         'Existing booking',
     );
     if ( ! in_array( $type, $allowed_types, true ) ) {
@@ -120,7 +121,7 @@ function daktravel_handle_enquiry() {
 
     $args = array( 'sent' => $sent );
     $return_type = daktravel_post_text( 'return_type' );
-    if ( in_array( $return_type, array( 'israel', 'group', 'business', 'complex', 'existing', 'general' ), true ) ) {
+    if ( in_array( $return_type, array( 'israel', 'group', 'business', 'complex', 'existing', 'general', 'holiday', 'mauritius', 'zanzibar' ), true ) ) {
         $args['type'] = $return_type;
     }
 

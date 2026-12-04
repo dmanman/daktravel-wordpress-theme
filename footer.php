@@ -5,7 +5,8 @@
             <p>Established in Johannesburg in 2006. Specialist South Africa–Israel travel, groups, business travel and complex international journeys.</p>
             <p><a target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. I would like assistance with a travel enquiry.' ) ); ?>">WhatsApp Us</a><br>
             <a href="<?php echo esc_url( home_url( '/contact/#enquiry' ) ); ?>">Email / Send an enquiry</a><br>
-            <span>Telephone: +27 11 440 5980</span></p>
+            <span>Telephone: +27 11 440 5980</span><br>
+            <span>17 Northfield Avenue, Glenhazel, Johannesburg</span></p>
         </div>
         <div>
             <h3 style="color:#fff;">Services</h3>

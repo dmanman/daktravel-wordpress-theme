@@ -272,3 +272,4 @@ require_once get_template_directory() . '/inc/site-pages.php';
 require_once get_template_directory() . '/inc/enquiry-form.php';
 require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/seo-audit-enhancements.php';
+require_once get_template_directory() . '/inc/audit-fixes.php';

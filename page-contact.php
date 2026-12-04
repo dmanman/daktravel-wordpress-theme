@@ -7,8 +7,11 @@ $type_map = array(
     'group'    => 'Group or delegation',
     'business' => 'Business travel',
     'complex'  => 'Complex personal travel',
-    'existing' => 'Existing booking',
-    'general'  => 'General travel enquiry',
+    'existing'  => 'Existing booking',
+    'general'   => 'General travel enquiry',
+    'holiday'   => 'Mauritius or Zanzibar holiday',
+    'mauritius' => 'Mauritius or Zanzibar holiday',
+    'zanzibar'  => 'Mauritius or Zanzibar holiday',
 );
 $prefill_type = isset( $type_map[ $requested_type ] ) ? $type_map[ $requested_type ] : 'General travel enquiry';
 
@@ -53,6 +56,7 @@ if ( isset( $_GET['sent'] ) ) {
                 <a class="btn btn--outline" href="#enquiry">Email Enquiry</a>
             </div>
             <p class="contact-phone"><strong>Telephone:</strong> <a href="tel:+27114405980">+27 11 440 5980</a> <span>if you prefer to call</span></p>
+            <p class="contact-phone"><strong>Office:</strong> <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=D.A.K%20Travel%2C%2017%20Northfield%20Avenue%2C%20Glenhazel%2C%20Johannesburg">17 Northfield Avenue, Glenhazel, Johannesburg</a></p>
         </div>
         <?php echo wp_kses_post( daktravel_media_slot( 'daktravel_contact_image', 'Aircraft wing above the clouds', 'Personal travel service', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&fm=jpg&q=82&w=1800' ) ); ?>
     </div>
@@ -88,6 +92,7 @@ if ( isset( $_GET['sent'] ) ) {
                         <option value="Group or delegation" <?php selected( $prefill_type, 'Group or delegation' ); ?>>Group or delegation</option>
                         <option value="Business travel" <?php selected( $prefill_type, 'Business travel' ); ?>>Business travel</option>
                         <option value="Complex personal travel" <?php selected( $prefill_type, 'Complex personal travel' ); ?>>Complex personal travel</option>
+                        <option value="Mauritius or Zanzibar holiday" <?php selected( $prefill_type, 'Mauritius or Zanzibar holiday' ); ?>>Mauritius or Zanzibar holiday</option>
                         <option value="Existing booking" <?php selected( $prefill_type, 'Existing booking' ); ?>>Existing booking</option>
                     </select>
                 </label>
@@ -129,7 +134,7 @@ if ( isset( $_GET['sent'] ) ) {
             <label class="form-full">Tell us what you need<span>*</span><textarea name="message" rows="5" required></textarea></label>
             <div class="form-submit">
                 <button class="btn btn--primary" type="submit">Send Enquiry</button>
-                <span>Sent directly to D.A.K Travel.</span>
+                <span>Sent directly to D.A.K Travel. We use these details only to handle your enquiry &mdash; see our <a href="<?php echo esc_url( home_url( '/privacy-notice/' ) ); ?>">Privacy notice</a>.</span>
             </div>
         </form>
     </div>

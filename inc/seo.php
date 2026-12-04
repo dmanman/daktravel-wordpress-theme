@@ -25,6 +25,11 @@ function daktravel_has_seo_plugin() {
  * South Africa oriented.
  */
 function daktravel_current_language_tag() {
+    // The /he/ section is served with the site's English locale, so detect it by path.
+    if ( function_exists( 'daktravel_is_hebrew_request_path' ) && daktravel_is_hebrew_request_path() ) {
+        return 'he-IL';
+    }
+
     $locale = str_replace( '_', '-', (string) get_locale() );
 
     if ( 0 === stripos( $locale, 'he' ) ) {
@@ -162,7 +167,8 @@ function daktravel_seo_primary_image() {
     }
 
     if ( is_page( array( 'israel-travel', 'flights-to-israel-from-johannesburg', 'flights-from-israel-to-south-africa', 'south-africa-israel-flight-routes' ) ) ) {
-        return 'https://upload.wikimedia.org/wikipedia/commons/2/2b/Azriely_Center.jpg';
+        // 960px thumbnail (~300 KB): the 2.8 MB original is too large for WhatsApp previews.
+        return 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Azriely_Center.jpg/960px-Azriely_Center.jpg';
     }
 
     if ( is_singular() && has_post_thumbnail() ) {
@@ -172,7 +178,7 @@ function daktravel_seo_primary_image() {
         }
     }
 
-    return '';
+    return function_exists( 'daktravel_default_share_image' ) ? daktravel_default_share_image() : '';
 }
 
 function daktravel_seo_document_title( $title ) {
@@ -242,9 +248,14 @@ function daktravel_output_schema() {
         'description'   => 'Established in Johannesburg in 2006, D.A.K Travel specialises in flights and travel between South Africa and Israel, return journeys, complex international travel, groups, delegations and organisational travel.',
         'address'       => array(
             '@type'           => 'PostalAddress',
+            'streetAddress'   => '17 Northfield Avenue, Glenhazel',
             'addressLocality' => 'Johannesburg',
+            'addressRegion'   => 'Gauteng',
+            'postalCode'      => '2192',
             'addressCountry'  => 'ZA',
         ),
+        'hasMap'        => 'https://www.google.com/maps/search/?api=1&query=D.A.K%20Travel%2C%2017%20Northfield%20Avenue%2C%20Glenhazel%2C%20Johannesburg',
+        'image'         => function_exists( 'daktravel_default_share_image' ) ? daktravel_default_share_image() : '',
         'areaServed'    => array(
             array( '@type' => 'Country', 'name' => 'South Africa' ),
             array( '@type' => 'Country', 'name' => 'Israel' ),
