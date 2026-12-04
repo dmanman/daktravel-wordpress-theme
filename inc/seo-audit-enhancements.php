@@ -21,28 +21,28 @@ function daktravel_refine_seo_defaults( $defaults ) {
             'description' => 'Johannesburg travel specialists for South Africa–Israel flights, groups, delegations, business travel and complex international journeys. Personal expert support.',
         ),
         'israel-travel' => array(
-            'title'       => 'South Africa–Israel Travel & Flights | D.A.K Travel',
-            'description' => 'Specialist help with flights between South Africa and Israel, including connections, baggage, fare flexibility, groups, families and return travel.',
+            'title'       => 'South Africa–Israel Flights & Travel | D.A.K Travel',
+            'description' => 'Flights between South Africa and Israel from Johannesburg, Cape Town and Durban. Ethiopian Airlines via Addis Ababa and other airlines compared for you.',
         ),
         'flights-to-israel-from-johannesburg' => array(
-            'title'       => 'Flights to Israel from Johannesburg | D.A.K Travel',
-            'description' => 'Compare Johannesburg to Israel flight options, connections, baggage and fare flexibility with D.A.K Travel, including Tel Aviv–Johannesburg return travel.',
+            'title'       => 'Flights from Johannesburg to Tel Aviv, Israel | D.A.K Travel',
+            'description' => 'Johannesburg–Tel Aviv flights compared: Ethiopian Airlines via Addis Ababa, Etihad and European airlines. Journey times, baggage and fare rules.',
         ),
         'flights-to-israel-from-cape-town' => array(
-            'title'       => 'Flights to Israel from Cape Town | D.A.K Travel',
-            'description' => 'Compare Cape Town to Israel flight routes, connections, baggage, ticket structure and fare flexibility with specialist help from D.A.K Travel.',
+            'title'       => 'Flights from Cape Town to Tel Aviv, Israel | D.A.K Travel',
+            'description' => 'Cape Town–Tel Aviv flights: airlines that fly from Cape Town, connections through Johannesburg, journey times, baggage and the return to Cape Town.',
         ),
         'flights-to-israel-from-durban' => array(
-            'title'       => 'Flights to Israel from Durban | D.A.K Travel',
-            'description' => 'Compare Durban to Israel flights, domestic and international connections, baggage and fare flexibility with specialist help from D.A.K Travel.',
+            'title'       => 'Flights from Durban to Tel Aviv, Israel | D.A.K Travel',
+            'description' => 'Durban–Tel Aviv flights: airlines that fly from King Shaka, connections through Johannesburg, journey times, baggage and the return to Durban.',
         ),
         'flights-from-israel-to-south-africa' => array(
-            'title'       => 'Flights from Israel to South Africa | D.A.K Travel',
-            'description' => 'Compare Tel Aviv to South Africa flights, Johannesburg connections and onward domestic travel, with practical advice on baggage and fare flexibility.',
+            'title'       => 'Flights from Tel Aviv to South Africa | D.A.K Travel',
+            'description' => 'Flights from Israel to Johannesburg, Cape Town and Durban: Ethiopian Airlines via Addis Ababa and other airlines, Ben Gurion tips and domestic connections.',
         ),
         'south-africa-israel-flight-routes' => array(
-            'title'       => 'South Africa–Israel Flight Routes | D.A.K Travel',
-            'description' => 'Compare practical South Africa–Israel flight routes from Johannesburg, Cape Town, Durban and regional cities, including return travel from Tel Aviv.',
+            'title'       => 'South Africa–Israel Flight Routes & Airlines | D.A.K Travel',
+            'description' => 'Which airlines fly between South Africa and Israel, where you change planes and how long it takes. From D.A.K Travel, Johannesburg Israel specialists.',
         ),
         'groups-delegations' => array(
             'title'       => 'Group & Delegation Travel South Africa | D.A.K Travel',

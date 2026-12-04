@@ -3,72 +3,69 @@
 <section class="dak-page-hero">
     <div class="container dak-page-hero-grid">
         <div class="dak-page-hero-copy">
-            <div class="eyebrow">Cape Town to Israel</div>
-            <h1>Flights to Israel from Cape Town, planned as one complete journey.</h1>
-            <p class="lead">D.A.K Travel helps Cape Town travellers compare practical ways to reach Israel, including international connections, possible domestic feeder sectors, baggage, fare conditions and the return journey.</p>
+            <div class="eyebrow">Cape Town to Tel Aviv · Checked <?php echo esc_html( daktravel_israel_routes_checked() ); ?></div>
+            <h1>Flights from Cape Town to Tel Aviv.</h1>
+            <p class="lead">There are no nonstop flights, so you change planes once. From Cape Town you can fly straight to Addis Ababa on Ethiopian Airlines, our most-booked route, or to Europe, without going through Johannesburg.</p>
             <div class="dak-page-actions">
-                <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please assist me with flights from Cape Town to Israel.' ) ); ?>">WhatsApp Us</a>
-                <a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Send Your Dates</a>
+                <a class="btn btn--primary" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Get a Cape Town–Tel Aviv Quote</a>
+                <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please quote flights from Cape Town to Tel Aviv.' ) ); ?>">WhatsApp Us</a>
             </div>
         </div>
         <?php echo wp_kses_post( daktravel_media_slot( 'daktravel_israel_image', 'Tel Aviv, Israel for Cape Town to Israel travel', 'Cape Town to Israel travel', 'https://images.unsplash.com/photo-1646226303063-1e5334284894?auto=format&fit=crop&fm=jpg&q=82&w=1800' ) ); ?>
     </div>
 </section>
 
-<section class="dak-intro-section">
-    <div class="container dak-narrow">
-        <div class="eyebrow">Cape Town–Israel flight planning</div>
-        <h2>The best option depends on more than the first fare you see.</h2>
-        <p class="lead">For Cape Town to Israel travel, we compare the itinerary as a whole: where you connect, how long the journey takes, whether baggage is handled through, how the fare can be changed and how the return sectors fit together.</p>
-        <div class="dak-feature-list">
-            <div class="dak-feature-row"><span class="num">01</span><strong>Connection strategy</strong><p>We compare sensible international connections and, where appropriate, options that use a domestic sector before the international journey.</p></div>
-            <div class="dak-feature-row"><span class="num">02</span><strong>Through ticket vs separate sectors</strong><p>Where bookings are split, the practical risks can be different. We explain how the sectors fit together before you decide.</p></div>
-            <div class="dak-feature-row"><span class="num">03</span><strong>Baggage &amp; fare conditions</strong><p>We look at baggage allowances and the important change or cancellation conditions that apply to the fare being considered.</p></div>
-            <div class="dak-feature-row"><span class="num">04</span><strong>Return to Cape Town</strong><p>Your travel back from Israel is planned with the same attention to connection quality, timing and your final South African destination.</p></div>
-        </div>
-    </div>
-</section>
-
-<section class="section section--ivory">
+<section class="dak-intro-section" id="airlines" aria-labelledby="cpt-airlines-heading">
     <div class="container">
         <div class="section-intro">
-            <div class="eyebrow">Useful route guides</div>
-            <h2>Compare Cape Town with the wider South Africa–Israel picture.</h2>
-            <p class="lead">Your best itinerary may depend on the available routing for the exact date, so it helps to understand the wider route options rather than looking at Cape Town in isolation.</p>
+            <div class="eyebrow">Airlines from Cape Town</div>
+            <h2 id="cpt-airlines-heading">Cape Town–Tel Aviv flights by airline.</h2>
+            <p class="lead">These airlines fly from Cape Town International to their home airport, where you connect to Tel Aviv. The same airlines fly you home.</p>
         </div>
-        <div class="service-grid">
-            <article class="service-card"><div class="service-no">ROUTES</div><h3>South Africa–Israel flight routes</h3><p>See how we compare Johannesburg, Cape Town, Durban and regional-city journeys.</p><a class="text-link" href="<?php echo esc_url( home_url('/south-africa-israel-flight-routes/') ); ?>">Compare route planning</a></article>
-            <article class="service-card"><div class="service-no">RETURN</div><h3>Israel to South Africa</h3><p>Planning the return properly matters just as much as the outbound journey.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-from-israel-to-south-africa/') ); ?>">Plan the return journey</a></article>
-        </div>
+        <?php echo daktravel_israel_connections_table( array( 'origin' => 'CPT' ) ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
     </div>
 </section>
 
-<section class="dak-dark-band">
-    <div class="container dak-narrow">
-        <div class="eyebrow">D.A.K Travel</div>
-        <h2>Specialist help for South Africa–Israel travel.</h2>
-        <p>We assist individuals, families, students, elderly travellers, groups and organisations. Instead of relying on a permanent published schedule, we check the options that make sense for your actual travel dates.</p>
+<section class="section section--ivory" id="ethiopian" aria-labelledby="cpt-ethiopian-heading">
+    <div class="container dak-route-feature">
+        <div>
+            <div class="eyebrow">The route we book most</div>
+            <h2 id="cpt-ethiopian-heading">Cape Town to Tel Aviv on Ethiopian.</h2>
+            <p class="lead">Ethiopian flies twice a day from Cape Town to Addis Ababa, where you change for Tel Aviv. No domestic flight, and often one of the shortest journeys.</p>
+            <p>Most of our Cape Town clients fly this way. Because we book it so often, we can tell you quickly which flights connect well for your dates and what the fare includes.</p>
+            <p><a class="text-link" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Ask for an Ethiopian quote</a></p>
+        </div>
+        <?php echo daktravel_israel_ethiopian_facts_list(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
     </div>
 </section>
 
-<section class="section" aria-labelledby="cape-town-israel-faq">
+<section class="section" aria-labelledby="cpt-options-heading">
     <div class="container dak-narrow">
-        <div class="eyebrow">Common questions</div>
-        <h2 id="cape-town-israel-faq">Cape Town to Israel flight questions</h2>
+        <div class="eyebrow">Your options</div>
+        <h2 id="cpt-options-heading">Three ways to fly from Cape Town.</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can D.A.K arrange the full trip from Cape Town to Israel?</strong><p>Yes. We can assess the outbound and return journey together, including relevant connecting sectors and practical connection times.</p></div>
-            <div class="dak-feature-row"><strong>Should I book separate tickets if the price looks cheaper?</strong><p>Not automatically. Separate tickets can change how missed connections, baggage and rebooking are handled. We compare the practical trade-offs before you book.</p></div>
-            <div class="dak-feature-row"><strong>Can I return to a different South African city?</strong><p>Yes. Different return points and multi-city arrangements can be considered where the fare and itinerary allow it.</p></div>
-            <div class="dak-feature-row"><strong>Do flight options change?</strong><p>Yes. Airline schedules and routings can change, which is why we check current availability for your dates rather than publishing a permanent flight schedule.</p></div>
+            <div class="dak-feature-row"><span class="num">01</span><strong>Through Addis Ababa</strong><p>Ethiopian from Cape Town, changing in Addis Ababa. Usually the quickest and the route most of our clients choose.</p></div>
+            <div class="dak-feature-row"><span class="num">02</span><strong>Through Europe</strong><p>Lufthansa to Frankfurt, Edelweiss to Zurich, Air France to Paris, KLM to Amsterdam or British Airways to London. Longer, but useful for a stopover or for collecting miles. Some of these fly from Cape Town only in summer.</p></div>
+            <div class="dak-feature-row"><span class="num">03</span><strong>Through Johannesburg</strong><p>A domestic flight to Johannesburg, then Ethiopian or Etihad. We put both flights on one ticket so the airline is responsible if the first is late.</p></div>
         </div>
     </div>
 </section>
 
-<section class="dak-quiet-cta">
-    <div class="container dak-quiet-cta-inner">
-        <div><div class="eyebrow">Cape Town to Israel</div><h2>Send us your dates and priorities.</h2><p>Tell us whether price, journey time or flexibility matters most and we will compare the sensible options.</p></div>
-        <div class="dak-page-actions"><a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please assist me with flights from Cape Town to Israel.' ) ); ?>">WhatsApp Us</a><a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Email / Enquire</a></div>
+<section class="dak-dark-band"><div class="container dak-narrow"><div class="eyebrow">Coming home</div><h2>The return to Cape Town, on the same ticket.</h2><p>We book the trip home from Tel Aviv with the outward flights, so your return to Cape Town is planned and changed together. If you want to come home to a different city, we can arrange that too.</p></div></section>
+
+<section class="section" aria-labelledby="cpt-israel-faq">
+    <div class="container dak-narrow">
+        <div class="eyebrow">Questions</div>
+        <h2 id="cpt-israel-faq">Cape Town to Tel Aviv flight questions</h2>
+        <div class="dak-feature-list">
+            <div class="dak-feature-row"><strong>Do I have to fly through Johannesburg?</strong><p>No. Ethiopian, Lufthansa, Edelweiss, Air France, KLM and British Airways all fly from Cape Town to their own hub, where you connect to Tel Aviv.</p></div>
+            <div class="dak-feature-row"><strong>How long does it take from Cape Town to Tel Aviv?</strong><p>It depends on the day and the connection. Ethiopian through Addis Ababa is usually the quickest; we give you the total time for each option before you book.</p></div>
+            <div class="dak-feature-row"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
+            <div class="dak-feature-row"><strong>Can I fly into Tel Aviv and come home to Johannesburg instead?</strong><p>Yes. Different departure and return cities are possible where the fare allows it.</p></div>
+        </div>
     </div>
 </section>
+
+<section class="dak-quiet-cta"><div class="container dak-quiet-cta-inner"><div><div class="eyebrow">More South Africa–Israel travel</div><h2>Comparing more routes?</h2><p>See <a href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">all South Africa–Israel routes and airlines</a>, <a href="<?php echo esc_url( home_url( '/flights-to-israel-from-johannesburg/' ) ); ?>">Johannesburg to Tel Aviv flights</a>, <a href="<?php echo esc_url( home_url( '/flights-from-israel-to-south-africa/' ) ); ?>">flights from Israel to South Africa</a>, or our <a href="<?php echo esc_url( home_url( '/israel-travel/' ) ); ?>">South Africa–Israel travel service</a>.</p></div><div class="dak-page-actions"><a class="btn btn--outline" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Send Your Dates</a></div></div></section>
 </main>
 <?php get_footer(); ?>

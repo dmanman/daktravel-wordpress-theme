@@ -3,72 +3,68 @@
 <section class="dak-page-hero">
     <div class="container dak-page-hero-grid">
         <div class="dak-page-hero-copy">
-            <div class="eyebrow">Durban to Israel</div>
-            <h1>Flights to Israel from Durban, with the connections properly coordinated.</h1>
-            <p class="lead">D.A.K Travel helps Durban travellers compare practical routes to Israel, including domestic and international connections, baggage, fare flexibility and the journey back to South Africa.</p>
+            <div class="eyebrow">Durban to Tel Aviv · Checked <?php echo esc_html( daktravel_israel_routes_checked() ); ?></div>
+            <h1>Flights from Durban to Tel Aviv.</h1>
+            <p class="lead">There are no nonstop flights, so you change planes at least once. From 11 December 2026 Ethiopian Airlines flies daily from Durban to Addis Ababa, our most-booked route to Tel Aviv. Otherwise you connect through Johannesburg.</p>
             <div class="dak-page-actions">
-                <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please assist me with flights from Durban to Israel.' ) ); ?>">WhatsApp Us</a>
-                <a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Send Your Dates</a>
+                <a class="btn btn--primary" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Get a Durban–Tel Aviv Quote</a>
+                <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please quote flights from Durban to Tel Aviv.' ) ); ?>">WhatsApp Us</a>
             </div>
         </div>
         <?php echo wp_kses_post( daktravel_media_slot( 'daktravel_israel_image', 'Tel Aviv, Israel for Durban to Israel travel', 'Durban to Israel travel', 'https://images.unsplash.com/photo-1646226303063-1e5334284894?auto=format&fit=crop&fm=jpg&q=82&w=1800' ) ); ?>
     </div>
 </section>
 
-<section class="dak-intro-section">
-    <div class="container dak-narrow">
-        <div class="eyebrow">Durban–Israel flight planning</div>
-        <h2>Connection timing can matter as much as the fare.</h2>
-        <p class="lead">A Durban to Israel journey may involve more than one sector. We compare the complete chain so that domestic and international flights make practical sense together rather than being chosen independently.</p>
-        <div class="dak-feature-list">
-            <div class="dak-feature-row"><span class="num">01</span><strong>Domestic feeder connections</strong><p>Where a South African feeder flight is needed, we consider the time between sectors and how the domestic leg fits with the international itinerary.</p></div>
-            <div class="dak-feature-row"><span class="num">02</span><strong>International route choices</strong><p>We compare the routings available for your actual dates, looking at total journey time and the quality of the connection rather than price alone.</p></div>
-            <div class="dak-feature-row"><span class="num">03</span><strong>Baggage &amp; ticket structure</strong><p>We check baggage and whether the journey is held on one ticket or split across separate bookings, because that can affect how disruptions are handled.</p></div>
-            <div class="dak-feature-row"><span class="num">04</span><strong>Return to Durban</strong><p>The return from Israel is coordinated through to Durban, or to a different South African destination if your plans require it.</p></div>
-        </div>
-    </div>
-</section>
-
-<section class="section section--ivory">
+<section class="dak-intro-section" id="airlines" aria-labelledby="dur-airlines-heading">
     <div class="container">
         <div class="section-intro">
-            <div class="eyebrow">Plan the whole route</div>
-            <h2>Durban is part of a wider South Africa–Israel itinerary.</h2>
-            <p class="lead">We connect the regional and international pieces of the journey and help you understand where the trade-offs are.</p>
+            <div class="eyebrow">Airlines from Durban</div>
+            <h2 id="dur-airlines-heading">Durban–Tel Aviv flights by airline.</h2>
+            <p class="lead">Only Ethiopian flies from King Shaka to an airport with onward flights to Tel Aviv. The note under the table lists the airlines you can reach through Johannesburg.</p>
         </div>
-        <div class="service-grid">
-            <article class="service-card"><div class="service-no">ROUTES</div><h3>South Africa–Israel flight routes</h3><p>Compare route-planning considerations from Johannesburg, Cape Town, Durban and regional cities.</p><a class="text-link" href="<?php echo esc_url( home_url('/south-africa-israel-flight-routes/') ); ?>">See route planning</a></article>
-            <article class="service-card"><div class="service-no">RETURN</div><h3>Israel to South Africa</h3><p>See how we plan Tel Aviv departures and onward travel to your final South African city.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-from-israel-to-south-africa/') ); ?>">Plan the return journey</a></article>
-        </div>
+        <?php echo daktravel_israel_connections_table( array( 'origin' => 'DUR' ) ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
     </div>
 </section>
 
-<section class="dak-dark-band">
-    <div class="container dak-narrow">
-        <div class="eyebrow">South Africa–Israel specialists</div>
-        <h2>One consultant can keep the sectors together.</h2>
-        <p>D.A.K can help when your trip includes domestic flights, international connections, family members on different routes or a return to a different city. We consider how the pieces work together before ticketing.</p>
+<section class="section section--ivory" id="ethiopian" aria-labelledby="dur-ethiopian-heading">
+    <div class="container dak-route-feature">
+        <div>
+            <div class="eyebrow">The route we book most</div>
+            <h2 id="dur-ethiopian-heading">Durban to Tel Aviv on Ethiopian.</h2>
+            <p class="lead">From 11 December 2026 Ethiopian flies daily from Durban to Addis Ababa, where you change for Tel Aviv. You avoid a domestic flight and a change in Johannesburg.</p>
+            <p>Most of our clients flying to Israel choose Ethiopian. Because we book it so often, we can tell you quickly which flights connect well for your dates and what the fare includes.</p>
+            <p><a class="text-link" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Ask for an Ethiopian quote</a></p>
+        </div>
+        <?php echo daktravel_israel_ethiopian_facts_list(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
     </div>
 </section>
 
-<section class="section" aria-labelledby="durban-israel-faq">
+<section class="section" aria-labelledby="dur-options-heading">
     <div class="container dak-narrow">
-        <div class="eyebrow">Common questions</div>
-        <h2 id="durban-israel-faq">Durban to Israel flight questions</h2>
+        <div class="eyebrow">Your options</div>
+        <h2 id="dur-options-heading">Two ways to fly from Durban.</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can you arrange Durban through to Israel as one journey?</strong><p>We can compare the available ticketing and routing options and explain how the sectors connect, including any domestic feeder flight that may be required.</p></div>
-            <div class="dak-feature-row"><strong>What if I need to overnight before the international flight?</strong><p>We take practical connection timing into account and can identify when a same-day connection or an overnight arrangement makes more sense.</p></div>
-            <div class="dak-feature-row"><strong>Can my return finish in Johannesburg or Cape Town instead?</strong><p>Yes. Different return destinations and open-jaw arrangements can be considered where the itinerary and fare allow it.</p></div>
-            <div class="dak-feature-row"><strong>Why not just book the cheapest combination online?</strong><p>The cheapest combination may involve separate tickets, difficult connection times or restrictive fare conditions. We compare the full journey so you can see those trade-offs before paying.</p></div>
+            <div class="dak-feature-row"><span class="num">01</span><strong>Through Addis Ababa</strong><p>Ethiopian from King Shaka, changing in Addis Ababa. One change only.</p></div>
+            <div class="dak-feature-row"><span class="num">02</span><strong>Through Johannesburg</strong><p>A domestic flight to Johannesburg, then Ethiopian, Etihad or a European airline. Useful when the Durban flight doesn't suit your dates. We put every flight on one ticket so the airline is responsible if the first is late.</p></div>
         </div>
     </div>
 </section>
 
-<section class="dak-quiet-cta">
-    <div class="container dak-quiet-cta-inner">
-        <div><div class="eyebrow">Durban to Israel</div><h2>Send us your dates and final destination.</h2><p>We will compare the practical options and explain the differences clearly.</p></div>
-        <div class="dak-page-actions"><a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please assist me with flights from Durban to Israel.' ) ); ?>">WhatsApp Us</a><a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Email / Enquire</a></div>
+<section class="dak-dark-band"><div class="container dak-narrow"><div class="eyebrow">Coming home</div><h2>The return to Durban, on the same ticket.</h2><p>We book the trip home from Tel Aviv with the outward flights. If you come back through Johannesburg, you clear passport control and customs there and check your bags in again, so we leave enough time for the connection.</p></div></section>
+
+<section class="section" aria-labelledby="dur-israel-faq">
+    <div class="container dak-narrow">
+        <div class="eyebrow">Questions</div>
+        <h2 id="dur-israel-faq">Durban to Tel Aviv flight questions</h2>
+        <div class="dak-feature-list">
+            <div class="dak-feature-row"><strong>Is there a flight from Durban to Israel without going through Johannesburg?</strong><p>Yes. From 11 December 2026 Ethiopian flies daily from Durban to Addis Ababa, with connections to Tel Aviv. There is no nonstop flight.</p></div>
+            <div class="dak-feature-row"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
+            <div class="dak-feature-row"><strong>How long does it take from Durban to Tel Aviv?</strong><p>It depends on the day and the connection. We give you the total time for each option before you book.</p></div>
+            <div class="dak-feature-row"><strong>Can I come home to a different city?</strong><p>Yes. You can fly out from Durban and come home to Johannesburg or Cape Town, for example, where the fare allows it.</p></div>
+        </div>
     </div>
 </section>
+
+<section class="dak-quiet-cta"><div class="container dak-quiet-cta-inner"><div><div class="eyebrow">More South Africa–Israel travel</div><h2>Comparing more routes?</h2><p>See <a href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">all South Africa–Israel routes and airlines</a>, <a href="<?php echo esc_url( home_url( '/flights-to-israel-from-johannesburg/' ) ); ?>">Johannesburg to Tel Aviv flights</a>, <a href="<?php echo esc_url( home_url( '/flights-from-israel-to-south-africa/' ) ); ?>">flights from Israel to South Africa</a>, or our <a href="<?php echo esc_url( home_url( '/israel-travel/' ) ); ?>">South Africa–Israel travel service</a>.</p></div><div class="dak-page-actions"><a class="btn btn--outline" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Send Your Dates</a></div></div></section>
 </main>
 <?php get_footer(); ?>

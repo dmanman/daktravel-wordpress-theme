@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.4
+
+South Africa–Israel flight pages rewritten around real routes (checked December 2026):
+
+- New airline table on the routes guide and on the Johannesburg, Cape Town, Durban and Israel-to-South Africa pages. One dated list in `inc/israel-routes.php` feeds every table; edit it and the "checked" month when airlines change.
+- Ethiopian Airlines via Addis Ababa featured first as the route D.A.K books most, with a facts panel (flights from each city, journey time, Addis Ababa transit, baggage, kosher meals).
+- Etihad, Lufthansa/SWISS, Air France/KLM and British Airways listed as alternatives. Emirates (no Tel Aviv connection since October 2026) and Turkish Airlines (no Tel Aviv flights since October 2023) shown as suspended.
+- Cape Town and Durban pages explain which airlines fly from each airport and when to connect through Johannesburg.
+- Israel-to-South Africa page: Ben Gurion arrival time, the 90-day visa exemption for Israeli passports, the SARS declaration and changing to a domestic flight in Johannesburg.
+- Removed the "we don't publish airline schedules" answers; new titles and descriptions for all six pages.
+- Table styles (`assets/css/israel-routes.css`) load only on the five pages with a table.
+
 ## 0.4.3
 
 - Homepage headline leads with the South Africa–Israel specialism: "South Africa–Israel travel, handled properly."; the lead opens with "Since 2006". Headline sizes tuned so the buttons stay on the first screen.

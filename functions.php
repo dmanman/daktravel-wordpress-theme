@@ -274,3 +274,4 @@ require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/seo-audit-enhancements.php';
 require_once get_template_directory() . '/inc/audit-fixes.php';
 require_once get_template_directory() . '/inc/reviews.php';
+require_once get_template_directory() . '/inc/israel-routes.php';

@@ -1,0 +1,186 @@
+/* South Africa–Israel connection tables and route notes (inc/israel-routes.php). */
+
+.dak-route-checked {
+  margin: 0 0 18px;
+  color: var(--dak-muted, #68737d);
+  font-size: .9rem;
+}
+
+.dak-route-table-wrap {
+  margin: 8px 0 0;
+  border: 1px solid var(--dak-line, rgba(10,23,35,.11));
+  background: var(--dak-paper, #fffdf9);
+}
+
+.dak-route-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .97rem;
+  line-height: 1.55;
+}
+
+.dak-route-table caption {
+  padding: 16px 20px 0;
+  text-align: left;
+  color: var(--dak-ink, #0a1723);
+  font-weight: 700;
+}
+
+.dak-route-table th,
+.dak-route-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--dak-line, rgba(10,23,35,.11));
+  text-align: left;
+  vertical-align: top;
+}
+
+.dak-route-table thead th {
+  color: var(--dak-muted, #68737d);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.dak-route-table tbody tr:last-child th,
+.dak-route-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.dak-route-table tbody th {
+  color: var(--dak-ink, #0a1723);
+  font-weight: 750;
+}
+
+.dak-route-table .dak-route-tag {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--dak-gold, #a98049);
+  color: #fff;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.dak-route-table tr.is-featured th,
+.dak-route-table tr.is-featured td {
+  background: var(--dak-cream, #f6f2ea);
+}
+
+.dak-route-table tr.is-featured th {
+  box-shadow: inset 4px 0 0 var(--dak-gold, #a98049);
+}
+
+.dak-route-table tr.is-suspended td,
+.dak-route-table tr.is-suspended th {
+  color: var(--dak-muted, #68737d);
+}
+
+.dak-route-note {
+  margin: 14px 0 0;
+  color: var(--dak-muted, #68737d);
+  font-size: .9rem;
+}
+
+/* Featured Ethiopian panel. */
+.dak-route-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.dak-route-facts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--dak-line, rgba(10,23,35,.11));
+}
+
+.dak-route-facts li {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--dak-line, rgba(10,23,35,.11));
+}
+
+.dak-route-facts li strong {
+  color: var(--dak-ink, #0a1723);
+}
+
+/* Phones: each table row becomes a card. */
+@media (max-width: 760px) {
+  .dak-route-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .dak-route-table,
+  .dak-route-table tbody,
+  .dak-route-table tr,
+  .dak-route-table th,
+  .dak-route-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .dak-route-table tr {
+    border-bottom: 1px solid var(--dak-line, rgba(10,23,35,.11));
+  }
+
+  .dak-route-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .dak-route-table caption {
+    display: block;
+    width: 100%;
+    padding: 16px 18px 4px;
+  }
+
+  .dak-route-table th,
+  .dak-route-table td {
+    padding: 4px 18px;
+    border-bottom: 0;
+  }
+
+  .dak-route-table tbody th {
+    padding-top: 16px;
+    font-size: 1.05rem;
+  }
+
+  .dak-route-table td:last-child {
+    padding-bottom: 16px;
+  }
+
+  .dak-route-table td[data-label]::before {
+    content: attr(data-label) ": ";
+    color: var(--dak-muted, #68737d);
+    font-weight: 700;
+  }
+
+  .dak-route-table tr.is-featured th {
+    box-shadow: inset 4px 0 0 var(--dak-gold, #a98049);
+  }
+
+  .dak-route-feature {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dak-route-facts li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+.dak-route-table .dak-route-tag--muted {
+  background: var(--dak-muted, #68737d);
+}

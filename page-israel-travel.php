@@ -45,7 +45,7 @@ get_header();
         <div class="dak-page-hero-copy">
             <div class="eyebrow">South Africa–Israel Travel · Established 2006</div>
             <h1>Flights and travel between South Africa and Israel, expertly managed.</h1>
-            <p class="lead">D.A.K Travel helps individuals, families, students, groups and organisations travel from South Africa to Israel — and return from Israel to South Africa — with practical route comparisons, clear fare advice and personal support.</p>
+            <p class="lead">D.A.K Travel books flights between South Africa and Israel for individuals, families, students, groups and organisations, in both directions. Most of our clients fly Ethiopian Airlines through Addis Ababa; we compare it with the other airlines for your dates and look after the booking until you're home.</p>
             <div class="dak-page-actions">
                 <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please assist me with travel between South Africa and Israel.' ) ); ?>">WhatsApp Us</a>
                 <a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Email / Enquire</a>
@@ -78,7 +78,7 @@ get_header();
         <h2>We compare the whole journey in both directions.</h2>
         <p class="lead">Whether you are flying from Johannesburg, Cape Town, Durban or a regional South African city to Israel, the best itinerary depends on more than the headline fare. We compare route, connection time, baggage, ticket structure, flexibility and how the return journey fits your plans.</p>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><span class="num">01</span><strong>South Africa to Israel</strong><p>We check sensible current flight options for your actual dates instead of relying on a permanent published schedule.</p></div>
+            <div class="dak-feature-row"><span class="num">01</span><strong>South Africa to Israel</strong><p>We compare Ethiopian Airlines with Etihad and the European airlines for your dates, from Johannesburg, Cape Town or Durban. See <a href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">routes and airlines</a>.</p></div>
             <div class="dak-feature-row"><span class="num">02</span><strong>Israel to South Africa</strong><p>We compare return and one-way options from Tel Aviv and coordinate onward South African connections where required.</p></div>
             <div class="dak-feature-row"><span class="num">03</span><strong>Fare conditions &amp; baggage</strong><p>We explain the important change, cancellation and baggage conditions before you commit to an itinerary.</p></div>
             <div class="dak-feature-row"><span class="num">04</span><strong>Help when plans change</strong><p>You have a real consultant who already understands how the booking fits together and can help when schedules or travel plans move.</p></div>
@@ -97,7 +97,7 @@ get_header();
             <article class="service-card"><div class="service-no">JOHANNESBURG</div><h3>Flights to Israel from Johannesburg</h3><p>Compare routing, connection time, baggage and fare flexibility from South Africa’s main international gateway.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-to-israel-from-johannesburg/') ); ?>">Johannesburg to Israel</a></article>
             <article class="service-card"><div class="service-no">CAPE TOWN</div><h3>Flights to Israel from Cape Town</h3><p>Understand international connections, possible feeder sectors and the return journey to Cape Town.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-to-israel-from-cape-town/') ); ?>">Cape Town to Israel</a></article>
             <article class="service-card"><div class="service-no">DURBAN</div><h3>Flights to Israel from Durban</h3><p>See how domestic and international connections can be coordinated as one complete journey.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-to-israel-from-durban/') ); ?>">Durban to Israel</a></article>
-            <article class="service-card"><div class="service-no">ALL ROUTES</div><h3>South Africa–Israel flight routes</h3><p>Compare route-planning considerations for Johannesburg, Cape Town, Durban and regional cities.</p><a class="text-link" href="<?php echo esc_url( home_url('/south-africa-israel-flight-routes/') ); ?>">Compare South Africa–Israel routes</a></article>
+            <article class="service-card"><div class="service-no">ALL ROUTES</div><h3>Routes and airlines</h3><p>Every airline connecting South Africa and Israel, where you change planes and how long it takes.</p><a class="text-link" href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">See routes and airlines</a></article>
         </div>
     </div>
 </section>
@@ -139,8 +139,8 @@ if ( ! $dead_sea ) {
         <div class="eyebrow">Common questions</div>
         <h2 id="south-africa-israel-faq">South Africa to Israel travel questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>What is the best way to fly from South Africa to Israel?</strong><p>There is no single best routing for every traveller. The answer depends on your departure city, dates, connection quality, baggage needs, fare conditions and how much flexibility you need.</p></div>
-            <div class="dak-feature-row"><strong>Do you publish a fixed airline schedule?</strong><p>No. Airline operations can change, so we check the current options for your travel dates rather than leaving a permanent schedule on the website that may become outdated.</p></div>
+            <div class="dak-feature-row"><strong>What is the best way to fly from South Africa to Israel?</strong><p>For most of our clients, Ethiopian Airlines through Addis Ababa: one of the shortest journeys, from Johannesburg, Cape Town or Durban. For particular dates, cabins or frequent-flyer programmes another airline can suit better, and we compare them for you.</p></div>
+            <div class="dak-feature-row"><strong>Which airlines fly between South Africa and Israel?</strong><p>There are no nonstop flights. Ethiopian Airlines through Addis Ababa is the route we book most; Etihad, Lufthansa, SWISS, Air France, KLM and British Airways also connect. Our <a href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">routes and airlines guide</a> lists them, with the date we last checked.</p></div>
             <div class="dak-feature-row"><strong>Can you arrange flights from Cape Town or Durban as well as Johannesburg?</strong><p>Yes. We plan journeys from Johannesburg, Cape Town, Durban and regional South African cities, including domestic feeder sectors where appropriate.</p></div>
             <div class="dak-feature-row"><strong>Can D.A.K help with groups travelling to Israel?</strong><p>Yes. Our <a href="<?php echo esc_url( home_url('/groups-delegations/') ); ?>">group and delegation travel service</a> can coordinate multiple passengers, different origin cities, deadlines and international connections.</p></div>
             <div class="dak-feature-row"><strong>Can you help if the airline changes my flight?</strong><p>Yes. We can review the changed itinerary and available alternatives subject to the airline’s rules, availability and the conditions of your ticket.</p></div>

@@ -46,10 +46,13 @@ get_header();
 <section class="dak-page-hero">
     <div class="container dak-page-hero-grid">
         <div class="dak-page-hero-copy">
-            <div class="eyebrow">Israel to South Africa</div>
-            <h1>Flights from Israel to South Africa, with the full return journey properly considered.</h1>
-            <p class="lead">D.A.K Travel helps travellers compare Tel Aviv–South Africa options and onward connections to Johannesburg, Cape Town, Durban and regional cities where required.</p>
-            <div class="dak-page-actions"><a class="btn btn--primary" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Start a Return Travel Enquiry</a></div>
+            <div class="eyebrow">Tel Aviv to South Africa · Checked <?php echo esc_html( daktravel_israel_routes_checked() ); ?></div>
+            <h1>Flights from Israel to South Africa.</h1>
+            <p class="lead">For Israelis visiting South Africa, olim flying home to see family and South Africans returning from Israel. Most of our clients fly Ethiopian Airlines from Tel Aviv through Addis Ababa to Johannesburg, Cape Town or Durban. We book one-way and return tickets that start in Israel.</p>
+            <div class="dak-page-actions">
+                <a class="btn btn--primary" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Get a Tel Aviv–South Africa Quote</a>
+                <a class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer" href="<?php echo esc_url( daktravel_whatsapp_url( 'Good day D.A.K Travel. Please quote flights from Tel Aviv to South Africa.' ) ); ?>">WhatsApp Us</a>
+            </div>
         </div>
         <figure class="dak-media-slot has-image dak-route-slideshow-frame">
             <div class="dak-route-slideshow dak-route-slideshow--<?php echo esc_attr( count( $south_africa_hero_images ) ); ?>" aria-hidden="true">
@@ -72,45 +75,67 @@ get_header();
     </div>
 </section>
 
-<section class="dak-intro-section">
+<section class="dak-intro-section" id="airlines" aria-labelledby="tlv-airlines-heading">
+    <div class="container">
+        <div class="section-intro">
+            <div class="eyebrow">Airlines from Tel Aviv</div>
+            <h2 id="tlv-airlines-heading">Tel Aviv–South Africa flights by airline.</h2>
+            <p class="lead">There are no nonstop flights, so you change planes once. Each airline below flies from Ben Gurion to its home airport and on to South Africa.</p>
+        </div>
+        <?php echo daktravel_israel_connections_table( array( 'direction' => 'to-south-africa' ) ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
+    </div>
+</section>
+
+<section class="section section--ivory" id="ethiopian" aria-labelledby="tlv-ethiopian-heading">
+    <div class="container dak-route-feature">
+        <div>
+            <div class="eyebrow">The route we book most</div>
+            <h2 id="tlv-ethiopian-heading">Tel Aviv to South Africa on Ethiopian.</h2>
+            <p class="lead">Ethiopian flies from Ben Gurion to Addis Ababa, where you change for Johannesburg, Cape Town or Durban. It is the route most of our clients take in both directions.</p>
+            <p>Because the airline flies to all three South African cities, many travellers going to Cape Town or Durban avoid an extra domestic flight.</p>
+            <p><a class="text-link" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Ask for an Ethiopian quote</a></p>
+        </div>
+        <?php echo daktravel_israel_ethiopian_facts_list(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in the function. ?>
+    </div>
+</section>
+
+<section class="section" aria-labelledby="tlv-practical-heading">
     <div class="container dak-narrow">
-        <div class="eyebrow">Tel Aviv to South Africa</div>
-        <h2>We look beyond the first flight on the screen.</h2>
-        <p class="lead">For travel from Israel back to South Africa, the best itinerary depends on the full route, connection quality, baggage, fare flexibility and where you ultimately need to finish your journey.</p>
+        <div class="eyebrow">Travelling from Israel</div>
+        <h2 id="tlv-practical-heading">Leaving Ben Gurion and arriving in South Africa.</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><span class="num">01</span><strong>Tel Aviv to Johannesburg</strong><p>We compare sensible current options for your dates and explain the practical differences between them.</p></div>
-            <div class="dak-feature-row"><span class="num">02</span><strong>Onward South African flights</strong><p>If Johannesburg is not your final destination, we can coordinate onward travel to Cape Town, Durban and regional cities.</p></div>
-            <div class="dak-feature-row"><span class="num">03</span><strong>One-way, return or different city</strong><p>We can consider one-way travel, round trips, different return cities and more flexible fare structures where appropriate.</p></div>
-            <div class="dak-feature-row"><span class="num">04</span><strong>Changes handled</strong><p>If schedules or dates move, you have a consultant who already understands how the sectors fit together.</p></div>
+            <div class="dak-feature-row"><span class="num">01</span><strong>Get to Ben Gurion early</strong><p>Security questioning and check-in take time. Israel Airports Authority asks international passengers to arrive three hours before departure, and earlier at busy times.</p></div>
+            <div class="dak-feature-row"><span class="num">02</span><strong>Visas for South Africa</strong><p>Israeli passport holders can visit South Africa for up to 90 days without a visa. Other passports have different rules; we check yours when you book.</p></div>
+            <div class="dak-feature-row"><span class="num">03</span><strong>SARS traveller declaration</strong><p>Travellers arriving in South Africa complete a traveller declaration for SARS. See our <a href="<?php echo esc_url( home_url( '/south-africa-traveller-declaration/' ) ); ?>">traveller declaration guide</a>.</p></div>
+            <div class="dak-feature-row"><span class="num">04</span><strong>Changing to a domestic flight</strong><p>If you change planes in Johannesburg for another South African city, you clear passport control and customs there and check your bags in again. We leave enough time for this and put both flights on one ticket where we can.</p></div>
         </div>
     </div>
 </section>
 
 <section class="section section--ivory">
     <div class="container">
-        <div class="section-intro"><div class="eyebrow">Complete the journey</div><h2>Returning beyond Johannesburg?</h2><p class="lead">Your international arrival may only be one part of the trip. We can consider onward South African travel when the itinerary is planned.</p></div>
+        <div class="section-intro"><div class="eyebrow">Where in South Africa?</div><h2>Flying to Cape Town, Durban or a smaller city?</h2></div>
         <div class="service-grid">
-            <article class="service-card"><div class="service-no">CAPE TOWN</div><h3>Returning to Cape Town</h3><p>We consider the connection from the international itinerary through to Cape Town and whether the sectors work sensibly together.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-to-israel-from-cape-town/') ); ?>">Cape Town travel guide</a></article>
-            <article class="service-card"><div class="service-no">DURBAN</div><h3>Returning to Durban</h3><p>Domestic timing, baggage and the ticket structure matter when the journey continues beyond Johannesburg.</p><a class="text-link" href="<?php echo esc_url( home_url('/flights-to-israel-from-durban/') ); ?>">Durban travel guide</a></article>
+            <article class="service-card"><div class="service-no">CAPE TOWN</div><h3>Tel Aviv to Cape Town</h3><p>Some airlines fly into Cape Town directly from their hub; otherwise we connect you through Johannesburg on one ticket.</p><a class="text-link" href="<?php echo esc_url( home_url( '/flights-to-israel-from-cape-town/' ) ); ?>">Cape Town guide</a></article>
+            <article class="service-card"><div class="service-no">DURBAN</div><h3>Tel Aviv to Durban</h3><p>Ethiopian flies from Addis Ababa to King Shaka daily from 11 December 2026. Other airlines connect through Johannesburg.</p><a class="text-link" href="<?php echo esc_url( home_url( '/flights-to-israel-from-durban/' ) ); ?>">Durban guide</a></article>
+            <article class="service-card"><div class="service-no">ELSEWHERE</div><h3>George, Gqeberha, East London and more</h3><p>We add the domestic flight from Johannesburg or Cape Town and time the connection properly.</p><a class="text-link" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Ask about your city</a></article>
         </div>
     </div>
 </section>
-
-<section class="dak-dark-band"><div class="container dak-narrow"><div class="eyebrow">South Africa–Israel specialists</div><h2>Your journey does not end when you leave Tel Aviv.</h2><p>We consider the complete trip back into South Africa, including domestic connections and practical timing, so the itinerary works from origin to final destination.</p></div></section>
 
 <section class="section" aria-labelledby="israel-south-africa-faq">
     <div class="container dak-narrow">
-        <div class="eyebrow">Common questions</div>
+        <div class="eyebrow">Questions</div>
         <h2 id="israel-south-africa-faq">Israel to South Africa flight questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can I fly back to a different South African city from the one I left?</strong><p>Yes. Different return cities can be considered where the fare and routing allow it.</p></div>
-            <div class="dak-feature-row"><strong>Can you coordinate my onward flight after Johannesburg?</strong><p>Yes. We can assess the onward domestic sector together with the international itinerary and connection timing.</p></div>
-            <div class="dak-feature-row"><strong>Should I book the domestic return separately?</strong><p>Sometimes that may make sense, but separate tickets can change how missed connections and baggage are handled. We explain the practical difference before you decide.</p></div>
-            <div class="dak-feature-row"><strong>Do return options change frequently?</strong><p>Schedules can change, so we check current availability for your actual travel date rather than relying on an undated route list.</p></div>
+            <div class="dak-feature-row"><strong>Can a South African agency book a ticket that starts in Israel?</strong><p>Yes. We book one-way and return tickets from Tel Aviv, and you deal with us in South Africa throughout the trip.</p></div>
+            <div class="dak-feature-row"><strong>How long is the flight from Tel Aviv to Johannesburg?</strong><p>On Ethiopian, about 11 to 15 hours; the morning flight from Tel Aviv reaches Johannesburg the same evening. Through Abu Dhabi or Europe it is usually 18 hours or more.</p></div>
+            <div class="dak-feature-row"><strong>Can I fly back to a different South African city?</strong><p>Yes. You can arrive in Cape Town and leave from Johannesburg, for example, where the fare allows it.</p></div>
+            <div class="dak-feature-row"><strong>Should I book the domestic flight separately?</strong><p>Usually not. On one ticket the airline must rebook you if the international flight is late; on separate tickets you may have to buy a new domestic ticket.</p></div>
         </div>
     </div>
 </section>
 
-<section class="dak-quiet-cta"><div class="container dak-quiet-cta-inner"><div><div class="eyebrow">Related Israel travel</div><h2>Planning both directions?</h2><p>See <a href="<?php echo esc_url( home_url('/flights-to-israel-from-johannesburg/') ); ?>">flights to Israel from Johannesburg</a>, compare <a href="<?php echo esc_url( home_url('/south-africa-israel-flight-routes/') ); ?>">South Africa–Israel flight routes</a>, or visit our main <a href="<?php echo esc_url( home_url('/israel-travel/') ); ?>">South Africa–Israel travel page</a>.</p></div><div class="dak-page-actions"><a class="btn btn--outline" href="<?php echo esc_url( home_url('/contact/?type=israel#enquiry') ); ?>">Send Your Dates</a></div></div></section>
+<section class="dak-quiet-cta"><div class="container dak-quiet-cta-inner"><div><div class="eyebrow">More South Africa–Israel travel</div><h2>Booking both directions?</h2><p>See <a href="<?php echo esc_url( home_url( '/south-africa-israel-flight-routes/' ) ); ?>">all South Africa–Israel routes and airlines</a>, <a href="<?php echo esc_url( home_url( '/flights-to-israel-from-johannesburg/' ) ); ?>">Johannesburg to Tel Aviv flights</a>, or our <a href="<?php echo esc_url( home_url( '/israel-travel/' ) ); ?>">South Africa–Israel travel service</a>.</p></div><div class="dak-page-actions"><a class="btn btn--outline" href="<?php echo esc_url( home_url( '/contact/?type=israel#enquiry' ) ); ?>">Send Your Dates</a></div></div></section>
 </main>
 <?php get_footer(); ?>
