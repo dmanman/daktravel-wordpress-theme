@@ -21,7 +21,7 @@
 
 .dak-route-table caption {
   padding: 16px 20px 0;
-  text-align: left;
+  text-align: start;
   color: var(--dak-ink, #0a1723);
   font-weight: 700;
 }
@@ -30,7 +30,7 @@
 .dak-route-table td {
   padding: 16px 20px;
   border-bottom: 1px solid var(--dak-line, rgba(10,23,35,.11));
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 
@@ -83,6 +83,11 @@
   margin: 14px 0 0;
   color: var(--dak-muted, #68737d);
   font-size: .9rem;
+}
+
+/* Hebrew pages: the gold marker sits on the right. */
+[dir="rtl"] .dak-route-table tr.is-featured th {
+  box-shadow: inset -4px 0 0 var(--dak-gold, #a98049);
 }
 
 /* Featured Ethiopian panel. */
@@ -183,4 +188,10 @@
 
 .dak-route-table .dak-route-tag--muted {
   background: var(--dak-muted, #68737d);
+}
+
+@media (max-width: 760px) {
+  [dir="rtl"] .dak-route-table tr.is-featured th {
+    box-shadow: inset -4px 0 0 var(--dak-gold, #a98049);
+  }
 }

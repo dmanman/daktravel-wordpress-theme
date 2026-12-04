@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.6
+
+Hebrew South Africa–Israel flight pages (checked December 2026):
+
+- Hebrew airline table on /he/flights-to-south-africa/ (Israel to South Africa) and /he/flights-to-israel-from-south-africa/ (South Africa to Israel), from the same dated list as the English tables. Hebrew names, hubs, journey times and notes live in `daktravel_israel_connections_he()` in `inc/israel-routes.php`.
+- Ethiopian Airlines via Addis Ababa featured first, with a Hebrew facts panel written for travellers leaving Israel.
+- "Before you fly" section on the Hebrew flights page: Ben Gurion check-in time, the 90-day visa exemption for Israeli passports, the SARS traveller declaration and changing to a domestic flight in Johannesburg.
+- New Hebrew title and description for the flights page, naming Ethiopian via Addis Ababa.
+- Table styles support right-to-left: text aligns to the start of the line and the gold "most booked" marker sits on the right.
+- Fixed the Hebrew header logo, which rendered 600 px wide on tablets; it now uses the same logo classes as the English header.
+
 ## 0.4.5
 
 - Removed the office street address from the English and Hebrew footers, the contact page, the TravelAgency schema (now Johannesburg, Gauteng only) and the Johannesburg flights page. The Hebrew homepage review button now opens the Business Profile instead of a Maps search for the address.

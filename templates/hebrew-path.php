@@ -30,7 +30,9 @@ if ( 'home' === $key ) {
 
 if ( 'flights' === $key ) {
     $route_css_path = get_template_directory() . '/assets/css/route-slideshow.css';
-    wp_enqueue_style( 'daktravel-route-slideshow-he', get_template_directory_uri() . '/assets/css/route-slideshow.css', array( 'daktravel-native-hebrew' ), file_exists( $route_css_path ) ? (string) filemtime( $route_css_path ) : $theme_version );
+    wp_enqueue_style( 'daktravel-route-slideshow-he', get_template_directory_uri() . '/assets/css/route-slideshow.css', array( 'daktravel-native-hebrew' ), file_exists( $route_css_path ) ? (string) filemtime( $route_css_path ) : $theme_version );
+    $routes_css_path = get_template_directory() . '/assets/css/israel-routes.css';
+    wp_enqueue_style( 'daktravel-israel-routes-he', get_template_directory_uri() . '/assets/css/israel-routes.css', array( 'daktravel-native-hebrew' ), file_exists( $routes_css_path ) ? (string) filemtime( $routes_css_path ) : $theme_version );
 }
 
 add_filter( 'pre_get_document_title', static function () use ( $pages, $key ) { return $pages[ $key ]['seo_title']; }, 9999 );

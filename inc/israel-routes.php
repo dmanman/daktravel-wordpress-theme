@@ -109,12 +109,76 @@ function daktravel_israel_connections() {
 }
 
 /**
+ * Hebrew wording for the connections, keyed by the English airline name.
+ * Keep in step with daktravel_israel_connections().
+ */
+function daktravel_israel_connections_he() {
+    return array(
+        'Ethiopian Airlines' => array(
+            'airline' => 'אתיופיאן איירליינס',
+            'hub'     => 'אדיס אבבה',
+            'journey' => 'כ־11–15 שעות בין תל אביב ליוהנסבורג',
+            'note'    => 'המסלול המהיר ביותר עם עצירה אחת. שלוש טיסות ביום ליוהנסבורג, שתיים לקייפטאון, וטיסה יומית לדרבן החל מ־11 בדצמבר 2026. קונקשנים רבים באותו היום.',
+        ),
+        'Etihad Airways' => array(
+            'airline' => 'אתיחאד',
+            'hub'     => 'אבו דאבי',
+            'journey' => 'כ־14 שעות במקרה הטוב, לרוב 18 ומעלה',
+            'note'    => 'טיסה אחת ביום ליוהנסבורג וכמה טיסות ביום מתל אביב, ולכן זמן הקונקשן תלוי ביום.',
+        ),
+        'Lufthansa and SWISS' => array(
+            'airline' => 'לופטהנזה וסוויס',
+            'hub'     => 'פרנקפורט, מינכן או ציריך',
+            'journey' => 'כ־18–24 שעות בין תל אביב ליוהנסבורג',
+            'note'    => 'מתאים לעצירת ביניים באירופה או לחברי Miles & More. לקייפטאון: לופטהנזה כל השנה, ואדלווייס (דרך ציריך) מדצמבר עד מאי.',
+        ),
+        'Air France and KLM' => array(
+            'airline' => 'אייר פראנס ו־KLM',
+            'hub'     => 'פריז או אמסטרדם',
+            'journey' => 'כ־18–24 שעות בין תל אביב ליוהנסבורג',
+            'note'    => 'לחברי Flying Blue. אייר פראנס טסה לקייפטאון מדצמבר עד מאי. טיסות KLM מתל אביב כללו לאחרונה עצירה בדרך.',
+        ),
+        'British Airways' => array(
+            'airline' => 'בריטיש איירווייס',
+            'hub'     => 'לונדון הית׳רו',
+            'journey' => 'כ־18–24 שעות בין תל אביב ליוהנסבורג',
+            'note'    => 'הטיסות היומיות בין תל אביב ללונדון חזרו באוקטובר 2026. נוח עם Avios או לעצירה בלונדון.',
+        ),
+        'Emirates' => array(
+            'airline' => 'אמירייטס',
+            'hub'     => 'דובאי',
+            'journey' => 'לא זמין כרגע',
+            'note'    => 'אמירייטס הפסיקה באוקטובר 2026 למכור את החיבור עם פליידובאי לתל אביב. נחזיר אותה לטבלה כשאפשר יהיה שוב להזמין כרטיס דרך דובאי.',
+        ),
+        'Turkish Airlines' => array(
+            'airline' => 'טורקיש איירליינס',
+            'hub'     => 'איסטנבול',
+            'journey' => 'לא זמין כרגע',
+            'note'    => 'אין טיסות לתל אביב מאז אוקטובר 2023.',
+        ),
+    );
+}
+
+/**
+ * The checked month in Hebrew ("דצמבר 2026").
+ */
+function daktravel_israel_routes_checked_he() {
+    $months = array(
+        'January' => 'ינואר', 'February' => 'פברואר', 'March' => 'מרץ', 'April' => 'אפריל',
+        'May' => 'מאי', 'June' => 'יוני', 'July' => 'יולי', 'August' => 'אוגוסט',
+        'September' => 'ספטמבר', 'October' => 'אוקטובר', 'November' => 'נובמבר', 'December' => 'דצמבר',
+    );
+    return strtr( daktravel_israel_routes_checked(), $months );
+}
+
+/**
  * Connection table.
  *
  * @param array $args {
  *     @type string $origin    'JNB', 'CPT', 'DUR' or '' for every airport.
  *     @type string $direction 'to-israel' or 'to-south-africa'.
  *     @type string $caption   Optional caption; a dated default is used.
+ *     @type string $lang      'en' or 'he'.
  * }
  */
 function daktravel_israel_connections_table( $args = array() ) {
@@ -124,8 +188,13 @@ function daktravel_israel_connections_table( $args = array() ) {
             'origin'    => '',
             'direction' => 'to-israel',
             'caption'   => '',
+            'lang'      => 'en',
         )
     );
+
+    if ( 'he' === $args['lang'] ) {
+        return daktravel_israel_connections_table_he( $args );
+    }
 
     $origin  = strtoupper( (string) $args['origin'] );
     $inbound = ( 'to-south-africa' === $args['direction'] );
@@ -217,6 +286,100 @@ function daktravel_israel_connections_table( $args = array() ) {
     <p class="dak-route-note">Schedules and journey times change with the season. We confirm the current flights, connection times and fares for your dates before you book.</p>
     <?php
     return ob_get_clean();
+}
+
+/**
+ * Hebrew connection table (all airports; for the /he/ flight pages).
+ */
+function daktravel_israel_connections_table_he( $args ) {
+    $inbound = ( 'to-south-africa' === $args['direction'] );
+    $he      = daktravel_israel_connections_he();
+    $cities  = array( 'JNB' => 'יוהנסבורג', 'CPT' => 'קייפטאון', 'DUR' => 'דרבן' );
+    $checked = daktravel_israel_routes_checked_he();
+    $caption = '' !== $args['caption'] ? $args['caption'] : (
+        $inbound
+            ? sprintf( 'מישראל לדרום אפריקה: טיסות עם עצירה אחת (נבדק ב%s)', $checked )
+            : sprintf( 'מדרום אפריקה לישראל: טיסות עם עצירה אחת (נבדק ב%s)', $checked )
+    );
+    $city_label = $inbound ? 'טסה אל' : 'טסה מ־';
+
+    ob_start();
+    ?>
+    <div class="dak-route-table-wrap">
+        <table class="dak-route-table">
+            <caption><?php echo esc_html( $caption ); ?></caption>
+            <thead>
+                <tr>
+                    <th scope="col">חברת תעופה</th>
+                    <th scope="col">עצירה ב־</th>
+                    <th scope="col"><?php echo esc_html( $city_label ); ?></th>
+                    <th scope="col">משך טיפוסי</th>
+                    <th scope="col">כדאי לדעת</th>
+                </tr>
+            </thead>
+            <tbody>
+            <?php foreach ( daktravel_israel_connections() as $row ) : ?>
+                <?php
+                if ( ! isset( $he[ $row['airline'] ] ) ) {
+                    continue;
+                }
+                $text    = $he[ $row['airline'] ];
+                $classes = array();
+                if ( ! empty( $row['featured'] ) ) {
+                    $classes[] = 'is-featured';
+                }
+                if ( ! empty( $row['suspended'] ) ) {
+                    $classes[] = 'is-suspended';
+                }
+                $names = array();
+                foreach ( (array) $row['from'] as $code ) {
+                    $names[] = isset( $cities[ $code ] ) ? $cities[ $code ] : $code;
+                }
+                ?>
+                <tr<?php echo $classes ? ' class="' . esc_attr( implode( ' ', $classes ) ) . '"' : ''; ?>>
+                    <th scope="row">
+                        <?php echo esc_html( $text['airline'] ); ?>
+                        <?php if ( ! empty( $row['featured'] ) ) : ?><br><span class="dak-route-tag">הכי נפוץ אצלנו</span><?php endif; ?>
+                        <?php if ( ! empty( $row['suspended'] ) ) : ?><br><span class="dak-route-tag dak-route-tag--muted">מושעה</span><?php endif; ?>
+                    </th>
+                    <td data-label="עצירה ב־"><?php echo esc_html( $text['hub'] ); ?></td>
+                    <td data-label="<?php echo esc_attr( $city_label ); ?>"><?php echo esc_html( implode( ', ', $names ) ); ?></td>
+                    <td data-label="משך טיפוסי"><?php echo esc_html( $text['journey'] ); ?></td>
+                    <td data-label="כדאי לדעת"><?php echo esc_html( $text['note'] ); ?></td>
+                </tr>
+            <?php endforeach; ?>
+            </tbody>
+        </table>
+    </div>
+    <p class="dak-route-note">לוחות הזמנים ומשכי הטיסה משתנים לפי העונה. לפני ההזמנה אנחנו מאשרים את הטיסות, זמני הקונקשן והמחירים לתאריכים שלכם.</p>
+    <?php
+    return ob_get_clean();
+}
+
+/**
+ * Ethiopian Airlines facts in Hebrew, written for travellers leaving Israel.
+ */
+function daktravel_israel_ethiopian_facts_he() {
+    return array(
+        'המסלול'          => 'מתל אביב לאדיס אבבה (כארבע שעות), ומשם ליוהנסבורג, קייפטאון או דרבן.',
+        'טיסות'           => 'שלוש ביום ליוהנסבורג, שתיים ביום לקייפטאון, וטיסה יומית לדרבן החל מ־11 בדצמבר 2026.',
+        'משך הנסיעה'      => 'כ־11 עד 15 שעות. טיסת הבוקר מתל אביב מגיעה ליוהנסבורג באותו ערב.',
+        'קונקשן ארוך'     => 'שהייה באזור הטרנזיט באדיס אבבה אינה דורשת ויזה. בהמתנה של 8 עד 24 שעות על כרטיס אחד של אתיופיאן, חברת התעופה מספקת בדרך כלל מלון וויזת מעבר.',
+        'כבודה'           => 'כבודה רשומה כלולה במחלקת תיירים. אנחנו מאשרים את מספר המזוודות והמשקל לפי הכרטיס שלכם.',
+        'ארוחות כשרות'    => 'אנחנו מזמינים ארוחות כשרות (KSML) כבר בזמן ההזמנה.',
+        'אם הטיסות נעצרות' => 'אתיופיאן השעתה את הטיסות לתל אביב לתקופות קצרות בזמן עימותים באזור, לאחרונה מפברואר עד אפריל 2026. אם זה קורה, אנחנו דואגים לכם להזמנה חלופית.',
+    );
+}
+
+/**
+ * Hebrew Ethiopian panel list markup.
+ */
+function daktravel_israel_ethiopian_facts_list_he() {
+    $html = '<ul class="dak-route-facts">';
+    foreach ( daktravel_israel_ethiopian_facts_he() as $label => $text ) {
+        $html .= '<li><strong>' . esc_html( $label ) . '</strong><span>' . esc_html( $text ) . '</span></li>';
+    }
+    return $html . '</ul>';
 }
 
 /**

@@ -22,7 +22,7 @@
 </div>
 <header class="site-header">
     <div class="container header-inner">
-        <div class="site-branding"><a class="dak-logo-link" href="<?php echo esc_url( daktravel_native_hebrew_url( 'home' ) ); ?>" aria-label="D.A.K Travel בעברית"><img class="dak-site-logo" src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/dak-logo-2026.svg' ); ?>" alt="D.A.K Travel" width="600" height="202" decoding="async"></a></div>
+        <div class="site-branding"><a class="legacy-logo-link dak-logo-link" href="<?php echo esc_url( daktravel_native_hebrew_url( 'home' ) ); ?>" aria-label="D.A.K Travel בעברית"><img class="legacy-site-logo dak-site-logo" src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/dak-logo-2026.svg' ); ?>" alt="D.A.K Travel" width="600" height="202" decoding="async"></a></div>
         <nav class="site-nav" aria-label="ניווט ראשי"><ul>
             <li><a class="nav-israel" href="<?php echo esc_url( daktravel_native_hebrew_url( 'flights' ) ); ?>">טיסות לדרום אפריקה</a></li>
             <li><a href="<?php echo esc_url( daktravel_native_hebrew_url( 'groups' ) ); ?>">קבוצות ומשלחות</a></li>

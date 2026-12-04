@@ -25,8 +25,8 @@ function daktravel_native_hebrew_pages() {
             'path'        => 'he/flights-to-south-africa',
             'slug'        => 'flights-to-south-africa',
             'title'       => 'טיסות מישראל לדרום אפריקה',
-            'seo_title'   => 'טיסות מישראל לדרום אפריקה | יוהנסבורג וקייפטאון | D.A.K Travel',
-            'description' => 'טיסות מישראל לדרום אפריקה, יוהנסבורג וקייפטאון. מידע על מסלולים, קונקשנים, כבודה, טיסות המשך ותנאי כרטיס עם D.A.K Travel ביוהנסבורג.',
+            'seo_title'   => 'טיסות מתל אביב לדרום אפריקה: חברות תעופה ומסלולים | D.A.K Travel',
+            'description' => 'טיסות מישראל ליוהנסבורג, קייפטאון ודרבן: אתיופיאן איירליינס דרך אדיס אבבה וחברות נוספות, משך הטיסה, כבודה, ויזה וטיפים ליציאה מנתב״ג.',
             'english'     => '/flights-from-israel-to-south-africa/',
         ),
         'groups' => array(
