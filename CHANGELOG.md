@@ -9,6 +9,7 @@ Search fixes from the December 2026 site audit (`inc/audit-fixes.php`):
 - Working Hebrew sitemap: renamed the provider to `dakhebrew` (`dak-hebrew` produced a 404 sitemap).
 - Email disclaimer removed from the sitemap; author archives redirect home.
 - hreflang return links on the Johannesburg, Complex travel, Mauritius and Zanzibar pages.
+- English pages print one canonical link (WordPress was adding an identical second one).
 - Hebrew pages: single set of canonical/description/hreflang tags, `og:locale` he_IL, canonical and description on the ETA-IL and SARS pages, Hebrew title on the SARS page.
 - Default 1200×630 share image (`assets/images/dak-share-1200x630.jpg`); smaller Israel share photo.
 - `lang="en-ZA"` on English pages.

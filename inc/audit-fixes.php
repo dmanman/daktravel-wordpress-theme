@@ -213,6 +213,25 @@ function daktravel_fix_english_hreflang_pairs() {
 }
 add_action( 'wp_head', 'daktravel_fix_english_hreflang_pairs', 3 );
 
+/**
+ * daktravel_output_seo_meta() prints the canonical; stop WordPress adding an
+ * identical second one. Runs before both, with the same conditions.
+ */
+function daktravel_fix_single_canonical() {
+    if ( daktravel_has_seo_plugin() || is_admin() || is_404() || is_search() ) {
+        return;
+    }
+    if ( false === has_action( 'wp_head', 'daktravel_output_seo_meta' ) || ! function_exists( 'daktravel_get_seo_meta' ) ) {
+        return;
+    }
+    $meta = daktravel_get_seo_meta();
+    if ( empty( $meta['description'] ) && empty( $meta['title'] ) ) {
+        return;
+    }
+    remove_action( 'wp_head', 'rel_canonical' );
+}
+add_action( 'wp_head', 'daktravel_fix_single_canonical', 0 );
+
 /* -------------------------------------------------------------------------
  * 4. Hebrew page tags.
  * ---------------------------------------------------------------------- */
