@@ -57,10 +57,10 @@
         <div class="eyebrow">Questions</div>
         <h2 id="dur-israel-faq">Durban to Tel Aviv flight questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Is there a flight from Durban to Israel without going through Johannesburg?</strong><p>Yes. From 11 December 2026 Ethiopian flies daily from Durban to Addis Ababa, with connections to Tel Aviv. There is no nonstop flight.</p></div>
-            <div class="dak-feature-row"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
-            <div class="dak-feature-row"><strong>How long does it take from Durban to Tel Aviv?</strong><p>It depends on the day and the connection. We give you the total time for each option before you book.</p></div>
-            <div class="dak-feature-row"><strong>Can I come home to a different city?</strong><p>Yes. You can fly out from Durban and come home to Johannesburg or Cape Town, for example, where the fare allows it.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Is there a flight from Durban to Israel without going through Johannesburg?</strong><p>Yes. From 11 December 2026 Ethiopian flies daily from Durban to Addis Ababa, with connections to Tel Aviv. There is no nonstop flight.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>How long does it take from Durban to Tel Aviv?</strong><p>It depends on the day and the connection. We give you the total time for each option before you book.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can I come home to a different city?</strong><p>Yes. You can fly out from Durban and come home to Johannesburg or Cape Town, for example, where the fare allows it.</p></div>
         </div>
     </div>
 </section>

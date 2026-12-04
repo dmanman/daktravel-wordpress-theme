@@ -125,11 +125,11 @@ get_header();
         <div class="eyebrow">Questions</div>
         <h2 id="johannesburg-israel-faq">Johannesburg to Tel Aviv flight questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Is there a direct flight from Johannesburg to Tel Aviv?</strong><p>Not at the moment. Every route changes planes once; the most popular change is in Addis Ababa with Ethiopian Airlines.</p></div>
-            <div class="dak-feature-row"><strong>How long does it take?</strong><p>On Ethiopian, about 11 to 15 hours when the connection in Addis Ababa is on the same day. Through Abu Dhabi or Europe it is usually 18 hours or more, so we always check the total time.</p></div>
-            <div class="dak-feature-row"><strong>Which airline is best from Johannesburg?</strong><p>For most of our clients, Ethiopian. If you prefer a particular airline, want to collect miles or need a different cabin, we compare Etihad, Lufthansa, SWISS, Air France, KLM and British Airways for your dates.</p></div>
-            <div class="dak-feature-row"><strong>When should I book?</strong><p>For Pesach, the autumn chagim, December–January and the July school holidays, two to four months ahead. At other times a few weeks is usually enough.</p></div>
-            <div class="dak-feature-row"><strong>Can you change my booking if plans change?</strong><p>Yes. Contact us and we'll arrange the change with the airline under your fare rules, which we explain before you book.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Is there a direct flight from Johannesburg to Tel Aviv?</strong><p>Not at the moment. Every route changes planes once; the most popular change is in Addis Ababa with Ethiopian Airlines.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>How long does it take?</strong><p>On Ethiopian, about 11 to 15 hours when the connection in Addis Ababa is on the same day. Through Abu Dhabi or Europe it is usually 18 hours or more, so we always check the total time.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Which airline is best from Johannesburg?</strong><p>For most of our clients, Ethiopian. If you prefer a particular airline, want to collect miles or need a different cabin, we compare Etihad, Lufthansa, SWISS, Air France, KLM and British Airways for your dates.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>When should I book?</strong><p>For Pesach, the autumn chagim, December–January and the July school holidays, two to four months ahead. At other times a few weeks is usually enough.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can you change my booking if plans change?</strong><p>Yes. Contact us and we'll arrange the change with the airline under your fare rules, which we explain before you book.</p></div>
         </div>
     </div>
 </section>

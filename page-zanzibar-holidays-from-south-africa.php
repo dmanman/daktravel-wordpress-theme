@@ -142,10 +142,10 @@ get_header();
         <div class="eyebrow">Common questions</div>
         <h2 id="zanzibar-holiday-faq">Zanzibar holiday questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can D.A.K arrange a Zanzibar holiday package from South Africa?</strong><p>Yes. We can coordinate the main travel components around your dates and requirements, including flights, resort accommodation, transfers and travel insurance where suitable.</p></div>
-            <div class="dak-feature-row"><strong>Can you help me choose which part of Zanzibar to stay in?</strong><p>Yes. Tell us the atmosphere, beach style, facilities and budget you prefer and we can narrow the resort and area options accordingly.</p></div>
-            <div class="dak-feature-row"><strong>Can Stone Town or excursions be included?</strong><p>Selected transfers and experiences can be considered depending on the holiday package and supplier options available for your dates.</p></div>
-            <div class="dak-feature-row"><strong>Do you also arrange Mauritius?</strong><p>Yes. D.A.K has a dedicated Mauritius holiday page as another selected island-holiday service.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can D.A.K arrange a Zanzibar holiday package from South Africa?</strong><p>Yes. We can coordinate the main travel components around your dates and requirements, including flights, resort accommodation, transfers and travel insurance where suitable.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can you help me choose which part of Zanzibar to stay in?</strong><p>Yes. Tell us the atmosphere, beach style, facilities and budget you prefer and we can narrow the resort and area options accordingly.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can Stone Town or excursions be included?</strong><p>Selected transfers and experiences can be considered depending on the holiday package and supplier options available for your dates.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Do you also arrange Mauritius?</strong><p>Yes. D.A.K has a dedicated Mauritius holiday page as another selected island-holiday service.</p></div>
         </div>
     </div>
 </section>

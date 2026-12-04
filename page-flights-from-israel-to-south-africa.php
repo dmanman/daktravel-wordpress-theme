@@ -128,10 +128,10 @@ get_header();
         <div class="eyebrow">Questions</div>
         <h2 id="israel-south-africa-faq">Israel to South Africa flight questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can a South African agency book a ticket that starts in Israel?</strong><p>Yes. We book one-way and return tickets from Tel Aviv, and you deal with us in South Africa throughout the trip.</p></div>
-            <div class="dak-feature-row"><strong>How long is the flight from Tel Aviv to Johannesburg?</strong><p>On Ethiopian, about 11 to 15 hours; the morning flight from Tel Aviv reaches Johannesburg the same evening. Through Abu Dhabi or Europe it is usually 18 hours or more.</p></div>
-            <div class="dak-feature-row"><strong>Can I fly back to a different South African city?</strong><p>Yes. You can arrive in Cape Town and leave from Johannesburg, for example, where the fare allows it.</p></div>
-            <div class="dak-feature-row"><strong>Should I book the domestic flight separately?</strong><p>Usually not. On one ticket the airline must rebook you if the international flight is late; on separate tickets you may have to buy a new domestic ticket.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can a South African agency book a ticket that starts in Israel?</strong><p>Yes. We book one-way and return tickets from Tel Aviv, and you deal with us in South Africa throughout the trip.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>How long is the flight from Tel Aviv to Johannesburg?</strong><p>On Ethiopian, about 11 to 15 hours; the morning flight from Tel Aviv reaches Johannesburg the same evening. Through Abu Dhabi or Europe it is usually 18 hours or more.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can I fly back to a different South African city?</strong><p>Yes. You can arrive in Cape Town and leave from Johannesburg, for example, where the fare allows it.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Should I book the domestic flight separately?</strong><p>Usually not. On one ticket the airline must rebook you if the international flight is late; on separate tickets you may have to buy a new domestic ticket.</p></div>
         </div>
     </div>
 </section>

@@ -276,3 +276,23 @@ body { background: var(--dak-paper); }
   .form-submit { display: block; }
   .form-submit span { display: block; margin-top: 10px; }
 }
+
+/* Question-and-answer rows (FAQ sections) have no number, so they use two
+   columns instead of the numbered three. Two-class selectors keep later
+   stylesheets (typography-premium, mobile-clarity) from overriding them. */
+.dak-feature-row.dak-feature-row--qa {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+}
+.dak-feature-row.dak-feature-row--qa strong {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+@media (max-width: 680px) {
+  .dak-feature-row.dak-feature-row--qa {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .dak-feature-row.dak-feature-row--qa p { grid-column: 1; }
+  .dak-feature-row.dak-feature-row--qa strong { font-size: 1.08rem; }
+}

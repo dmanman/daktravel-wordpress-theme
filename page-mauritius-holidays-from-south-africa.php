@@ -145,10 +145,10 @@ get_header();
         <div class="eyebrow">Common questions</div>
         <h2 id="mauritius-holiday-faq">Mauritius holiday questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Can D.A.K arrange a Mauritius holiday package from South Africa?</strong><p>Yes. We can combine the main travel components around your dates and requirements, including flights, resort accommodation, transfers and travel insurance where suitable.</p></div>
-            <div class="dak-feature-row"><strong>Can you help me compare resorts rather than just send package prices?</strong><p>Yes. Tell us what matters to you—family facilities, all-inclusive options, location, room type, budget or a quieter couples-style break—and we can narrow the options accordingly.</p></div>
-            <div class="dak-feature-row"><strong>Can travel insurance be arranged with the holiday?</strong><p>Yes. D.A.K can assist with travel-insurance options through established suppliers, subject to the applicable policy terms and eligibility.</p></div>
-            <div class="dak-feature-row"><strong>Do you only arrange Mauritius holidays?</strong><p>No. Mauritius is a selected leisure offering. D.A.K's wider work includes South Africa–Israel travel, groups and delegations, business travel and complex international journeys.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can D.A.K arrange a Mauritius holiday package from South Africa?</strong><p>Yes. We can combine the main travel components around your dates and requirements, including flights, resort accommodation, transfers and travel insurance where suitable.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can you help me compare resorts rather than just send package prices?</strong><p>Yes. Tell us what matters to you—family facilities, all-inclusive options, location, room type, budget or a quieter couples-style break—and we can narrow the options accordingly.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can travel insurance be arranged with the holiday?</strong><p>Yes. D.A.K can assist with travel-insurance options through established suppliers, subject to the applicable policy terms and eligibility.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Do you only arrange Mauritius holidays?</strong><p>No. Mauritius is a selected leisure offering. D.A.K's wider work includes South Africa–Israel travel, groups and delegations, business travel and complex international journeys.</p></div>
         </div>
     </div>
 </section>

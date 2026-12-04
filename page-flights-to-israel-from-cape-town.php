@@ -58,10 +58,10 @@
         <div class="eyebrow">Questions</div>
         <h2 id="cpt-israel-faq">Cape Town to Tel Aviv flight questions</h2>
         <div class="dak-feature-list">
-            <div class="dak-feature-row"><strong>Do I have to fly through Johannesburg?</strong><p>No. Ethiopian, Lufthansa, Edelweiss, Air France, KLM and British Airways all fly from Cape Town to their own hub, where you connect to Tel Aviv.</p></div>
-            <div class="dak-feature-row"><strong>How long does it take from Cape Town to Tel Aviv?</strong><p>It depends on the day and the connection. Ethiopian through Addis Ababa is usually the quickest; we give you the total time for each option before you book.</p></div>
-            <div class="dak-feature-row"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
-            <div class="dak-feature-row"><strong>Can I fly into Tel Aviv and come home to Johannesburg instead?</strong><p>Yes. Different departure and return cities are possible where the fare allows it.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Do I have to fly through Johannesburg?</strong><p>No. Ethiopian, Lufthansa, Edelweiss, Air France, KLM and British Airways all fly from Cape Town to their own hub, where you connect to Tel Aviv.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>How long does it take from Cape Town to Tel Aviv?</strong><p>It depends on the day and the connection. Ethiopian through Addis Ababa is usually the quickest; we give you the total time for each option before you book.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Should I book the Johannesburg flight separately to save money?</strong><p>Usually not. On one ticket the airline must rebook you if the domestic flight is late; on separate tickets a missed connection can mean buying a new international ticket.</p></div>
+            <div class="dak-feature-row dak-feature-row--qa"><strong>Can I fly into Tel Aviv and come home to Johannesburg instead?</strong><p>Yes. Different departure and return cities are possible where the fare allows it.</p></div>
         </div>
     </div>
 </section>

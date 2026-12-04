@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.7
+
+- Fixed the question-and-answer sections on the six Israel flight pages and the Mauritius and Zanzibar pages. Rows without a number put the question in the narrow number column (54 px on desktop, 34 px on phones), one word per line. These rows now use `dak-feature-row--qa`: question and answer side by side on desktop, stacked on phones (`assets/css/luxury-simple.css`).
+
 ## 0.4.6
 
 Hebrew South Africa–Israel flight pages (checked December 2026):
