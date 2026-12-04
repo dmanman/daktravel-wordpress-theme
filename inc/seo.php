@@ -248,13 +248,10 @@ function daktravel_output_schema() {
         'description'   => 'Established in Johannesburg in 2006, D.A.K Travel specialises in flights and travel between South Africa and Israel, return journeys, complex international travel, groups, delegations and organisational travel.',
         'address'       => array(
             '@type'           => 'PostalAddress',
-            'streetAddress'   => '17 Northfield Avenue, Glenhazel',
             'addressLocality' => 'Johannesburg',
             'addressRegion'   => 'Gauteng',
-            'postalCode'      => '2192',
             'addressCountry'  => 'ZA',
         ),
-        'hasMap'        => 'https://www.google.com/maps/search/?api=1&query=D.A.K%20Travel%2C%2017%20Northfield%20Avenue%2C%20Glenhazel%2C%20Johannesburg',
         'image'         => function_exists( 'daktravel_default_share_image' ) ? daktravel_default_share_image() : '',
         'areaServed'    => array(
             array( '@type' => 'Country', 'name' => 'South Africa' ),

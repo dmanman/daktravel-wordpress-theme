@@ -56,7 +56,6 @@ if ( isset( $_GET['sent'] ) ) {
                 <a class="btn btn--outline" href="#enquiry">Email Enquiry</a>
             </div>
             <p class="contact-phone"><strong>Telephone:</strong> <a href="tel:+27114405980">+27 11 440 5980</a> <span>if you prefer to call</span></p>
-            <p class="contact-phone"><strong>Office:</strong> <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=D.A.K%20Travel%2C%2017%20Northfield%20Avenue%2C%20Glenhazel%2C%20Johannesburg">17 Northfield Avenue, Glenhazel, Johannesburg</a></p>
         </div>
         <?php echo wp_kses_post( daktravel_media_slot( 'daktravel_contact_image', 'Aircraft wing above the clouds', 'Personal travel service', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&fm=jpg&q=82&w=1800' ) ); ?>
     </div>

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.5
+
+- Removed the office street address from the English and Hebrew footers, the contact page, the TravelAgency schema (now Johannesburg, Gauteng only) and the Johannesburg flights page. The Hebrew homepage review button now opens the Business Profile instead of a Maps search for the address.
+
 ## 0.4.4
 
 South Africa–Israel flight pages rewritten around real routes (checked December 2026):

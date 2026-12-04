@@ -118,7 +118,7 @@ get_header();
     </div>
 </section>
 
-<section class="dak-dark-band"><div class="container dak-narrow"><div class="eyebrow">D.A.K Travel, Glenhazel</div><h2>A Johannesburg agency that specialises in Israel.</h2><p>Since 2006 we have booked South Africa–Israel flights for families, students, elderly travellers, communal organisations and groups. If something changes, you call a consultant who knows your booking.</p></div></section>
+<section class="dak-dark-band"><div class="container dak-narrow"><div class="eyebrow">D.A.K Travel, Johannesburg</div><h2>A Johannesburg agency that specialises in Israel.</h2><p>Since 2006 we have booked South Africa–Israel flights for families, students, elderly travellers, communal organisations and groups. If something changes, you call a consultant who knows your booking.</p></div></section>
 
 <section class="section" aria-labelledby="johannesburg-israel-faq">
     <div class="container dak-narrow">
